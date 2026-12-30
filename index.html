@@ -6,10 +6,10 @@
 <title>Sanchit Mishra</title>
 <meta name="description" content="Sanchit Mishra: final-year B.Tech CSE student at JNU, New Delhi. Systems and simulation software in C++ and Python.">
 </head>
-<body bgcolor="#d9d9d9">
+<body>
 <br>
-<table align="center" width="794" cellpadding="30" cellspacing="0" bgcolor="#ffffff" frame="box" rules="none">
-<tr><td valign="top" height="1061"><font size="2">
+<table align="center" width="794" cellpadding="30" cellspacing="0">
+<tr><td valign="top"><font size="2">
 
 <center>
 <font size="6"><b>SANCHIT MISHRA</b></font><br>
@@ -69,9 +69,9 @@ New Delhi, India<br>
 <tr><td><b><a href="https://github.com/Dang3Rsm/AMS">π-AMS: Trading &amp; Execution Infrastructure</a></b> | <i>Python, Flask, MySQL, Threading, yfinance</i></td><td align="right"><b>Feb 2024</b></td></tr>
 </table>
 <table width="100%" cellpadding="0" cellspacing="0">
-<tr><td valign="top" width="24" align="center">&bull;</td><td>Developed an asynchronous order routing backend using Python, Flask, and multithreading to decouple HTTP intake from exchange fill simulation, enforcing pre-trade sizing and inventory checks with &lt;5 ms acceptance latency.</td></tr>
-<tr><td valign="top" width="24" align="center">&bull;</td><td>Utilized atomic MySQL triggers to handle post-fill ledger accounting in order to prevent concurrent race conditions, updating positions, VWAP, and immutable user audit logs in &lt;1 ms per fill.</td></tr>
-<tr><td valign="top" width="24" align="center">&bull;</td><td>Built a market data pipeline using APScheduler, yfinance, and Pandas to ingest live quotes and 5-min OHLC bars across 3,370+ NASDAQ tickers, using a vectorized NumPy session synthesizer to maintain ~99% uptime.</td></tr>
+<tr><td valign="top" width="24" align="center">&bull;</td><td>Built an order-routing backend in Python and Flask that takes orders over HTTP, runs pre-trade size and inventory checks, and simulates exchange fills in a separate thread.</td></tr>
+<tr><td valign="top" width="24" align="center">&bull;</td><td>Used MySQL triggers to update positions, average price (VWAP) and an audit log after every fill, so concurrent orders can't leave the ledger inconsistent.</td></tr>
+<tr><td valign="top" width="24" align="center">&bull;</td><td>Built a market data pipeline with APScheduler, yfinance and Pandas that collects live quotes and 5-minute price bars for NASDAQ stocks.</td></tr>
 </table>
 
 
